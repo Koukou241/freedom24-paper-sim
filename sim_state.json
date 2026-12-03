@@ -1,0 +1,115 @@
+{
+  "start_date": "2026-12-03",
+  "start_equity_eur": 1149.12,
+  "last_run_date": "2026-12-03",
+  "actual": {
+    "initialized": false,
+    "cash_eur": 40.75,
+    "positions": {
+      "RUI.PA": 5,
+      "EXH9.DE": 4,
+      "EXH1.DE": 6,
+      "VLN": 60,
+      "SPCX": 2
+    },
+    "fees_eur": 0.0,
+    "dividends_eur": 0.0,
+    "paid_divs": [],
+    "pending_orders": []
+  },
+  "risky": {
+    "initialized": true,
+    "cash_eur": 40.75,
+    "positions": {
+      "RUI.PA": 5,
+      "EXH9.DE": 4,
+      "EXH1.DE": 6,
+      "VLN": 60,
+      "SPCX": 2
+    },
+    "fees_eur": 0.0,
+    "dividends_eur": 0.0,
+    "paid_divs": [],
+    "pending_orders": [
+      {
+        "side": "SELL",
+        "ticker": "VLN",
+        "qty": "ALL",
+        "signal_date": "2026-12-03",
+        "reason": "Day0_Risky_Reset",
+        "set_cooldown": false
+      },
+      {
+        "side": "SELL",
+        "ticker": "RUI.PA",
+        "qty": "ALL",
+        "signal_date": "2026-12-03",
+        "reason": "Day0_Risky_Reset",
+        "set_cooldown": false
+      },
+      {
+        "side": "SELL",
+        "ticker": "EXH9.DE",
+        "qty": "ALL",
+        "signal_date": "2026-12-03",
+        "reason": "Day0_Risky_Reset",
+        "set_cooldown": false
+      },
+      {
+        "side": "SELL",
+        "ticker": "EXH1.DE",
+        "qty": "ALL",
+        "signal_date": "2026-12-03",
+        "reason": "Day0_Risky_Reset",
+        "set_cooldown": false
+      }
+    ],
+    "entry_px": {
+      "SPCX": 128.2096343107505
+    },
+    "peak_px": {
+      "SPCX": 128.2096343107505
+    },
+    "cooldown": {}
+  },
+  "medium": {
+    "initialized": true,
+    "cash_eur": 40.75,
+    "positions": {
+      "RUI.PA": 5,
+      "EXH9.DE": 4,
+      "EXH1.DE": 6,
+      "VLN": 60,
+      "SPCX": 2
+    },
+    "fees_eur": 0.0,
+    "dividends_eur": 0.0,
+    "paid_divs": [],
+    "pending_orders": [
+      {
+        "side": "SELL",
+        "ticker": "VLN",
+        "qty": "ALL",
+        "signal_date": "2026-12-03",
+        "reason": "Day0_Core_ExitVLN",
+        "set_cooldown": false
+      },
+      {
+        "side": "SELL",
+        "ticker": "RUI.PA",
+        "qty": "ALL",
+        "signal_date": "2026-12-03",
+        "reason": "Day0_Core_ExitRUI",
+        "set_cooldown": false
+      },
+      {
+        "side": "SELL",
+        "ticker": "EXH1.DE",
+        "qty": 3,
+        "signal_date": "2026-12-03",
+        "reason": "Day0_Core_TrimEXH1",
+        "set_cooldown": false
+      }
+    ]
+  }
+}
