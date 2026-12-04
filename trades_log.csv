@@ -1,0 +1,6 @@
+Date,Strategy,Side,Ticker,Qty,Raw_Open,Fill_Px_EUR,Fee_EUR,Reason
+2026-12-04,Strategy_A,SELL,RUI.PA,5,36.44,36.39,2.1,Day0_Risky_Reset
+2026-12-04,Strategy_A,SELL,EXH9.DE,4,61.05,60.96,2.08,Day0_Risky_Reset
+2026-12-04,Strategy_A,SELL,EXH1.DE,6,56.11,56.03,2.12,Day0_Risky_Reset
+2026-12-04,Strategy_B,SELL,RUI.PA,5,36.44,36.39,2.1,Day0_Core_ExitRUI
+2026-12-04,Strategy_B,SELL,EXH1.DE,3,56.11,56.03,2.06,Day0_Core_TrimEXH1
