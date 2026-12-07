@@ -4,3 +4,7 @@ Date,Strategy,Side,Ticker,Qty,Raw_Open,Fill_Px_EUR,Fee_EUR,Reason
 2026-12-04,Strategy_A,SELL,EXH1.DE,6,56.11,56.03,2.12,Day0_Risky_Reset
 2026-12-04,Strategy_B,SELL,RUI.PA,5,36.44,36.39,2.1,Day0_Core_ExitRUI
 2026-12-04,Strategy_B,SELL,EXH1.DE,3,56.11,56.03,2.06,Day0_Core_TrimEXH1
+2026-12-07,Strategy_A,SELL,VLN,60,1.49,1.38,3.12,Day0_Risky_Reset
+2026-12-07,Strategy_A,BUY,DFEN.DE,14,53.59,53.67,2.28,MomScore_3.19_(7.0%)
+2026-12-07,Strategy_B,SELL,VLN,60,1.49,1.38,3.12,Day0_Core_ExitVLN
+2026-12-07,Strategy_B,BUY,VUAA.DE,2,130.35,130.55,2.04,Core_DeployCash

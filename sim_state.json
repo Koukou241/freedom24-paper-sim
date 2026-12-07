@@ -1,7 +1,7 @@
 {
   "start_date": "2026-12-03",
   "start_equity_eur": 1149.12,
-  "last_run_date": "2026-12-04",
+  "last_run_date": "2026-12-07",
   "actual": {
     "initialized": false,
     "cash_eur": 40.75,
@@ -19,70 +19,55 @@
   },
   "risky": {
     "initialized": true,
-    "cash_eur": 796.3654037532807,
+    "cash_eur": 122.10288484647174,
     "positions": {
-      "VLN": 60,
-      "SPCX": 2
+      "SPCX": 2,
+      "DFEN.DE": 14
     },
-    "fees_eur": 6.3,
+    "fees_eur": 11.703452681805707,
     "dividends_eur": 0.0,
     "paid_divs": [],
     "pending_orders": [
       {
         "side": "SELL",
-        "ticker": "VLN",
+        "ticker": "SPCX",
         "qty": "ALL",
-        "signal_date": "2026-12-03",
-        "reason": "Day0_Risky_Reset",
-        "set_cooldown": false
-      },
-      {
-        "side": "BUY",
-        "ticker": "DFEN.DE",
-        "qty": "MAX",
-        "signal_date": "2026-12-04",
-        "reason": "MomScore_3.19_(7.0%)",
-        "set_cooldown": false,
-        "budget_eur": 796.37
+        "signal_date": "2026-12-07",
+        "reason": "TrendBreak_BelowSMA20",
+        "set_cooldown": true
       }
     ],
     "entry_px": {
-      "SPCX": 128.2096343107505
+      "SPCX": 128.2096343107505,
+      "DFEN.DE": 53.67038515281678
     },
     "peak_px": {
-      "SPCX": 128.48711535909607
+      "SPCX": 128.48711535909607,
+      "DFEN.DE": 53.67038515281678
     },
     "cooldown": {}
   },
   "medium": {
     "initialized": true,
-    "cash_eur": 386.59419997215275,
+    "cash_eur": 202.86601097943674,
     "positions": {
       "EXH9.DE": 4,
       "EXH1.DE": 3,
-      "VLN": 60,
-      "SPCX": 2
+      "SPCX": 2,
+      "VUAA.DE": 2
     },
-    "fees_eur": 4.16,
+    "fees_eur": 9.323452681805708,
     "dividends_eur": 0.0,
     "paid_divs": [],
     "pending_orders": [
       {
-        "side": "SELL",
-        "ticker": "VLN",
-        "qty": "ALL",
-        "signal_date": "2026-12-03",
-        "reason": "Day0_Core_ExitVLN",
-        "set_cooldown": false
-      },
-      {
         "side": "BUY",
         "ticker": "VUAA.DE",
         "qty": "MAX",
-        "signal_date": "2026-12-04",
+        "signal_date": "2026-12-07",
         "reason": "Core_DeployCash",
         "set_cooldown": false,
-        "budget_eur": 386.59
+        "budget_eur": 202.87
       }
     ]
   }
