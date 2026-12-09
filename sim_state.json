@@ -1,7 +1,7 @@
 {
   "start_date": "2026-12-03",
   "start_equity_eur": 1149.12,
-  "last_run_date": "2026-12-07",
+  "last_run_date": "2026-12-08",
   "actual": {
     "initialized": false,
     "cash_eur": 40.75,
@@ -19,33 +19,33 @@
   },
   "risky": {
     "initialized": true,
-    "cash_eur": 122.10288484647174,
+    "cash_eur": 355.8096544322933,
     "positions": {
-      "SPCX": 2,
       "DFEN.DE": 14
     },
-    "fees_eur": 11.703452681805707,
+    "fees_eur": 14.052568491507978,
     "dividends_eur": 0.0,
     "paid_divs": [],
     "pending_orders": [
       {
-        "side": "SELL",
-        "ticker": "SPCX",
-        "qty": "ALL",
-        "signal_date": "2026-12-07",
-        "reason": "TrendBreak_BelowSMA20",
-        "set_cooldown": true
+        "side": "BUY",
+        "ticker": "EXH1.DE",
+        "qty": "MAX",
+        "signal_date": "2026-12-08",
+        "reason": "MomScore_2.17_(3.1%)",
+        "set_cooldown": false,
+        "budget_eur": 355.81
       }
     ],
     "entry_px": {
-      "SPCX": 128.2096343107505,
       "DFEN.DE": 53.67038515281678
     },
     "peak_px": {
-      "SPCX": 128.48711535909607,
       "DFEN.DE": 53.67038515281678
     },
-    "cooldown": {}
+    "cooldown": {
+      "SPCX": 4
+    }
   },
   "medium": {
     "initialized": true,
