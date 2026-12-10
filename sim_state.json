@@ -1,7 +1,7 @@
 {
   "start_date": "2026-12-03",
   "start_equity_eur": 1149.12,
-  "last_run_date": "2026-12-08",
+  "last_run_date": "2026-12-10",
   "actual": {
     "initialized": false,
     "cash_eur": 40.75,
@@ -19,56 +19,39 @@
   },
   "risky": {
     "initialized": true,
-    "cash_eur": 355.8096544322933,
+    "cash_eur": 16.70492342948569,
     "positions": {
-      "DFEN.DE": 14
+      "DFEN.DE": 14,
+      "EXH1.DE": 6
     },
-    "fees_eur": 14.052568491507978,
+    "fees_eur": 16.172568491507977,
     "dividends_eur": 0.0,
     "paid_divs": [],
-    "pending_orders": [
-      {
-        "side": "BUY",
-        "ticker": "EXH1.DE",
-        "qty": "MAX",
-        "signal_date": "2026-12-08",
-        "reason": "MomScore_2.17_(3.1%)",
-        "set_cooldown": false,
-        "budget_eur": 355.81
-      }
-    ],
+    "pending_orders": [],
     "entry_px": {
-      "DFEN.DE": 53.67038515281678
+      "DFEN.DE": 53.67038515281678,
+      "EXH1.DE": 56.16412183380127
     },
     "peak_px": {
-      "DFEN.DE": 53.67038515281678
+      "DFEN.DE": 54.72999954223633,
+      "EXH1.DE": 56.164121833801275
     },
     "cooldown": {
-      "SPCX": 4
+      "SPCX": 3
     }
   },
   "medium": {
     "initialized": true,
-    "cash_eur": 202.86601097943674,
+    "cash_eur": 71.97799542310128,
     "positions": {
       "EXH9.DE": 4,
       "EXH1.DE": 3,
       "SPCX": 2,
-      "VUAA.DE": 2
+      "VUAA.DE": 3
     },
-    "fees_eur": 9.323452681805708,
+    "fees_eur": 11.343452681805708,
     "dividends_eur": 0.0,
     "paid_divs": [],
-    "pending_orders": [
-      {
-        "side": "BUY",
-        "ticker": "VUAA.DE",
-        "qty": "MAX",
-        "signal_date": "2026-12-07",
-        "reason": "Core_DeployCash",
-        "set_cooldown": false,
-        "budget_eur": 202.87
-      }
-    ]
+    "pending_orders": []
   }
 }

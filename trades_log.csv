@@ -9,3 +9,5 @@ Date,Strategy,Side,Ticker,Qty,Raw_Open,Fill_Px_EUR,Fee_EUR,Reason
 2026-12-07,Strategy_B,SELL,VLN,60,1.49,1.38,3.12,Day0_Core_ExitVLN
 2026-12-07,Strategy_B,BUY,VUAA.DE,2,130.35,130.55,2.04,Core_DeployCash
 2026-12-08,Strategy_A,SELL,SPCX,2,128.47,118.03,2.35,TrendBreak_BelowSMA20
+2026-12-10,Strategy_A,BUY,EXH1.DE,6,56.08,56.16,2.12,MomScore_2.17_(3.1%)
+2026-12-10,Strategy_B,BUY,VUAA.DE,1,128.675,128.87,2.02,Core_DeployCash
