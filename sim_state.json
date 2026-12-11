@@ -1,7 +1,7 @@
 {
   "start_date": "2026-12-03",
   "start_equity_eur": 1149.12,
-  "last_run_date": "2026-12-10",
+  "last_run_date": "2026-12-11",
   "actual": {
     "initialized": false,
     "cash_eur": 40.75,
@@ -27,7 +27,16 @@
     "fees_eur": 16.172568491507977,
     "dividends_eur": 0.0,
     "paid_divs": [],
-    "pending_orders": [],
+    "pending_orders": [
+      {
+        "side": "SELL",
+        "ticker": "EXH1.DE",
+        "qty": "ALL",
+        "signal_date": "2026-12-11",
+        "reason": "TrendBreak_BelowSMA20",
+        "set_cooldown": true
+      }
+    ],
     "entry_px": {
       "DFEN.DE": 53.67038515281678,
       "EXH1.DE": 56.16412183380127
@@ -37,7 +46,7 @@
       "EXH1.DE": 56.164121833801275
     },
     "cooldown": {
-      "SPCX": 3
+      "SPCX": 2
     }
   },
   "medium": {
