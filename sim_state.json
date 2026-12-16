@@ -1,7 +1,7 @@
 {
   "start_date": "2026-12-03",
   "start_equity_eur": 1149.12,
-  "last_run_date": "2026-12-15",
+  "last_run_date": "2026-12-16",
   "actual": {
     "initialized": false,
     "cash_eur": 40.75,
@@ -26,7 +26,17 @@
     "fees_eur": 18.29256849150798,
     "dividends_eur": 0.0,
     "paid_divs": [],
-    "pending_orders": [],
+    "pending_orders": [
+      {
+        "side": "BUY",
+        "ticker": "SPCX",
+        "qty": "MAX",
+        "signal_date": "2026-12-16",
+        "reason": "MomScore_1.90_(7.0%)",
+        "set_cooldown": false,
+        "budget_eur": 334.32
+      }
+    ],
     "entry_px": {
       "DFEN.DE": 53.67038515281678
     },
@@ -34,8 +44,7 @@
       "DFEN.DE": 54.91999816894531
     },
     "cooldown": {
-      "SPCX": 1,
-      "EXH1.DE": 4
+      "EXH1.DE": 3
     }
   },
   "medium": {

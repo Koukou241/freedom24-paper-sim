@@ -1,19 +1,20 @@
 # Freedom24 Autonomous Paper-Trading Dashboard
 
-**Last Market Session:** `2026-12-15` | **EUR/USD:** `1.0749` | **Start Date:** `2026-12-03` (`€1149.12`)
+**Last Market Session:** `2026-12-16` | **EUR/USD:** `1.0722` | **Start Date:** `2026-12-03` (`€1149.12`)
 
 ## Scoreboard (Net of Fees, Slippage & Dividend Tax)
 
 | Portfolio | Equity (EUR) | Total Return | vs. Actual | Fees Paid | Dividends | Cash (EUR) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Actual Freedom24 (Control)** | €1116.06 | -2.88% | +0.00% | €0.00 | €0.00 | €40.75 |
-| **Strategy A: Apex Sprint (High Risk)** | €1103.20 | -4.00% | -1.15% | €18.29 | €0.00 | €334.32 |
-| **Strategy B: Steady Core (3-5 Yr)** | €1122.95 | -2.28% | +0.62% | €11.34 | €0.00 | €71.98 |
+| **Actual Freedom24 (Control)** | €1112.94 | -3.15% | +0.00% | €0.00 | €0.00 | €40.75 |
+| **Strategy A: Apex Sprint (High Risk)** | €1094.94 | -4.71% | -1.62% | €18.29 | €0.00 | €334.32 |
+| **Strategy B: Steady Core (3-5 Yr)** | €1117.11 | -2.79% | +0.37% | €11.34 | €0.00 | €71.98 |
 
 ## Current Holdings & Queued T+1 Orders
 
 - **Actual Freedom24 (Control):** `EXH1.DE`: 6, `EXH9.DE`: 4, `RUI.PA`: 5, `SPCX`: 2, `VLN`: 60 (Cash: €40.75)
 - **Strategy A: Apex Sprint:** `DFEN.DE`: 14 (Cash: €334.32)
+  - *Queued for Next Open:* BUY MAX `SPCX` (MomScore_1.90_(7.0%))
 - **Strategy B: Steady Core:** `EXH1.DE`: 3, `EXH9.DE`: 4, `SPCX`: 2, `VUAA.DE`: 3 (Cash: €71.98)
 
 ## Last 10 Executed Fills & Dividends
