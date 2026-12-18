@@ -1,27 +1,25 @@
 # Freedom24 Autonomous Paper-Trading Dashboard
 
-**Last Market Session:** `2026-12-15` | **EUR/USD:** `1.0679` | **Start Date:** `2026-12-03` (`€1149.12`)
+**Last Market Session:** `2026-12-17` | **EUR/USD:** `1.0732` | **Start Date:** `2026-12-03` (`€1149.12`)
 
 ## Scoreboard (Net of Fees, Slippage & Dividend Tax)
 
 | Portfolio | Equity (EUR) | Total Return | vs. Actual | Fees Paid | Dividends | Cash (EUR) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Actual Freedom24 (Control)** | €1117.00 | -2.79% | +0.00% | €0.00 | €0.00 | €40.75 |
-| **Strategy A: Apex Sprint (High Risk)** | €1103.48 | -3.97% | -1.21% | €18.29 | €0.00 | €334.32 |
-| **Strategy B: Steady Core (3-5 Yr)** | €1123.59 | -2.22% | +0.59% | €11.34 | €0.00 | €71.98 |
+| **Actual Freedom24 (Control)** | €1123.63 | -2.22% | +0.00% | €0.00 | €0.00 | €40.75 |
+| **Strategy A: Apex Sprint (High Risk)** | €1087.92 | -5.33% | -3.18% | €20.75 | €0.00 | €54.61 |
+| **Strategy B: Steady Core (3-5 Yr)** | €1125.76 | -2.03% | +0.19% | €11.34 | €0.00 | €71.98 |
 
 ## Current Holdings & Queued T+1 Orders
 
 - **Actual Freedom24 (Control):** `EXH1.DE`: 6, `EXH9.DE`: 4, `RUI.PA`: 5, `SPCX`: 2, `VLN`: 60 (Cash: €40.75)
-- **Strategy A: Apex Sprint:** `DFEN.DE`: 14 (Cash: €334.32)
-  - *Queued for Next Open:* BUY MAX `SPCX` (MomScore_1.90_(7.0%))
+- **Strategy A: Apex Sprint:** `DFEN.DE`: 14, `SPCX`: 2 (Cash: €54.61)
 - **Strategy B: Steady Core:** `EXH1.DE`: 3, `EXH9.DE`: 4, `SPCX`: 2, `VUAA.DE`: 3 (Cash: €71.98)
 
 ## Last 10 Executed Fills & Dividends
 
 | Date | Strategy | Side | Ticker | Qty | Fill (EUR) | Fee (EUR) | Reason |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: | :--- |
-| 2026-12-04 | Strategy_B | SELL | `RUI.PA` | 5 | €36.39 | €2.10 | Day0_Core_ExitRUI |
 | 2026-12-04 | Strategy_B | SELL | `EXH1.DE` | 3 | €56.03 | €2.06 | Day0_Core_TrimEXH1 |
 | 2026-12-07 | Strategy_A | SELL | `VLN` | 60 | €1.38 | €3.12 | Day0_Risky_Reset |
 | 2026-12-07 | Strategy_A | BUY | `DFEN.DE` | 14 | €53.67 | €2.28 | MomScore_3.19_(7.0%) |
@@ -31,3 +29,4 @@
 | 2026-12-10 | Strategy_A | BUY | `EXH1.DE` | 6 | €56.16 | €2.12 | MomScore_2.17_(3.1%) |
 | 2026-12-10 | Strategy_B | BUY | `VUAA.DE` | 1 | €128.87 | €2.02 | Core_DeployCash |
 | 2026-12-15 | Strategy_A | SELL | `EXH1.DE` | 6 | €53.29 | €2.12 | TrendBreak_BelowSMA20 |
+| 2026-12-17 | Strategy_A | BUY | `SPCX` | 2 | €138.63 | €2.46 | MomScore_1.90_(7.0%) |

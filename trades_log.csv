@@ -12,3 +12,4 @@ Date,Strategy,Side,Ticker,Qty,Raw_Open,Fill_Px_EUR,Fee_EUR,Reason
 2026-12-10,Strategy_A,BUY,EXH1.DE,6,56.08,56.16,2.12,MomScore_2.17_(3.1%)
 2026-12-10,Strategy_B,BUY,VUAA.DE,1,128.675,128.87,2.02,Core_DeployCash
 2026-12-15,Strategy_A,SELL,EXH1.DE,6,53.37,53.29,2.12,TrendBreak_BelowSMA20
+2026-12-17,Strategy_A,BUY,SPCX,2,148.555,138.63,2.46,MomScore_1.90_(7.0%)
