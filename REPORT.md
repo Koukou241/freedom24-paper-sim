@@ -1,14 +1,14 @@
 # Freedom24 Autonomous Paper-Trading Dashboard
 
-**Last Market Session:** `2026-12-18` | **EUR/USD:** `1.0731` | **Start Date:** `2026-12-03` (`€1149.12`)
+**Last Market Session:** `2026-12-21` | **EUR/USD:** `1.0692` | **Start Date:** `2026-12-03` (`€1149.12`)
 
 ## Scoreboard (Net of Fees, Slippage & Dividend Tax)
 
 | Portfolio | Equity (EUR) | Total Return | vs. Actual | Fees Paid | Dividends | Cash (EUR) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Actual Freedom24 (Control)** | €1142.69 | -0.56% | +0.00% | €0.00 | €0.00 | €40.75 |
-| **Strategy A: Apex Sprint (High Risk)** | €1101.28 | -4.16% | -3.62% | €20.75 | €0.00 | €54.61 |
-| **Strategy B: Steady Core (3-5 Yr)** | €1147.37 | -0.15% | +0.41% | €11.34 | €0.00 | €71.98 |
+| **Actual Freedom24 (Control)** | €1138.12 | -0.96% | +0.00% | €0.00 | €0.00 | €40.75 |
+| **Strategy A: Apex Sprint (High Risk)** | €1098.15 | -4.44% | -3.51% | €20.75 | €0.00 | €54.61 |
+| **Strategy B: Steady Core (3-5 Yr)** | €1144.24 | -0.42% | +0.54% | €11.34 | €0.00 | €71.98 |
 
 ## Current Holdings & Queued T+1 Orders
 
