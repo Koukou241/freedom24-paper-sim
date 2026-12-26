@@ -1,7 +1,7 @@
 {
   "start_date": "2026-12-03",
   "start_equity_eur": 1149.12,
-  "last_run_date": "2026-12-23",
+  "last_run_date": "2026-12-24",
   "actual": {
     "initialized": false,
     "cash_eur": 40.75,
@@ -34,7 +34,7 @@
     },
     "peak_px": {
       "DFEN.DE": 58.02000045776367,
-      "SPCX": 144.7014265928379
+      "SPCX": 145.34450755957735
     },
     "cooldown": {}
   },
